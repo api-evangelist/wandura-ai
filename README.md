@@ -1,4 +1,4 @@
-# wandura-ai
+# Wandura AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-wandura-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://wandura.ai/
+Wandura AI is a browser‑based AI creative studio that enables users to generate images, video, and audio using a variety of generative models. It offers tools such as Drama Studio, Cinema Studio, and Ads Studio, and operates on a credit‑based pricing model. The platform is a product of Apero Technologies Group Pte. Ltd., providing a no‑install, web‑only experience for creators and integrates with AI assistants via its MCP.
+
+**Areas:** AI · Creative · Media · Studio · Generative
+
+## Wandura AI on APIs.io
+
+Everything profiled for Wandura AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wandura-ai/](https://apis.io/providers/wandura-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Wandura AI Jobs API](https://apis.io/apis/wandura-ai/wandura-ai-jobs-api/) — The Jobs API from Wandura AI, for jobs.
+- [Wandura AI Models API](https://apis.io/apis/wandura-ai/wandura-ai-models-api/) — The Models API from Wandura AI, for models.
+- [Wandura AI Styles API](https://apis.io/apis/wandura-ai/wandura-ai-styles-api/) — The Styles API from Wandura AI, for styles.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Wandura Ai Webhooks](https://apis.io/asyncapis/wandura-ai/wandura-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Wandura AI Agentic Access](https://apis.io/agentic-access/wandura-ai/wandura-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Job](https://apis.io/schemas/wandura-ai/wandura-ai-job/)
+- [JobRequest](https://apis.io/schemas/wandura-ai/wandura-ai-job-request/)
+- [Model](https://apis.io/schemas/wandura-ai/wandura-ai-model/)
+- [RawJobRequest](https://apis.io/schemas/wandura-ai/wandura-ai-raw-job-request/)
+- [Style](https://apis.io/schemas/wandura-ai/wandura-ai-style/)
+- [ToolJobRequest](https://apis.io/schemas/wandura-ai/wandura-ai-tool-job-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wandura Ai Context](https://apis.io/jsonld/wandura-ai/wandura-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Wandura AI API Rules](https://apis.io/rules/wandura-ai/wandura-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Wandura AI Authentication](https://apis.io/security/wandura-ai/wandura-ai-authentication/)
+- [Wandura AI Domain Security](https://apis.io/security/wandura-ai/wandura-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Wandura AI Plans Pricing](https://apis.io/plans/wandura-ai/wandura-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wandura.ai/)
+- [Documentation](https://www.wandura.ai/)
+- [Getting started](https://docs.wandura.ai/developers/quickstart)
+- [API reference](https://www.wandura.ai/mcp)
+- [Pricing](https://www.wandura.ai/pricing)
+- [Changelog](https://docs.wandura.ai/changelog)
+- [Blog](https://www.wandura.ai/blog)
+- [Terms of service](https://www.wandura.ai/terms)
+- [Privacy policy](https://www.wandura.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 59.1** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 67.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 58.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 61.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wandura-ai/](https://apis.io/providers/wandura-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Wandura AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wandura-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
